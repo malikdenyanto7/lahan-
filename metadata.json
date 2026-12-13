@@ -1,0 +1,6 @@
+{
+  "name": "LahanLive",
+  "description": "Permainan bangun lahan interaktif yang terhubung langsung dengan komentar TikTok Live, memunculkan karakter sesuai akun dan menjawab otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
